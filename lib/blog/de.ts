@@ -5,6 +5,107 @@
 import type { PostSlug, PostText } from '.';
 
 export const de: Record<PostSlug, PostText> = {
+  'wasserleitungen-frost-schuetzen': {
+    title: 'Wasserleitungen vor Frost schützen: So vermeiden Sie einen Rohrbruch',
+    description: 'Frost und Wasserleitungen: welche Stellen im Haus gefährdet sind, wie Sie Außenwasserhahn und Leitungen winterfest machen und was bei einer eingefrorenen Leitung zu tun ist.',
+    excerpt: 'Eine einzige Frostnacht reicht, damit eine Leitung im kalten Keller oder am Außenwasserhahn platzt. Mit ein paar Handgriffen vor dem Winter lässt sich das fast immer verhindern.',
+    alt: 'Undichte Wasserleitung unter einer Küchenspüle',
+    takeaways: [
+      'Gefährdet sind vor allem Leitungen in unbeheizten Räumen, in Außenwänden und der Außenwasserhahn.',
+      'Den Außenwasserhahn vor dem ersten Frost innen absperren und die Leitung leer laufen lassen.',
+      'Die Heizung im Winter nie ganz abschalten, auch nicht im Urlaub. Und wissen, wo der Hauptabsperrhahn ist.',
+    ],
+    sections: [
+      {
+        heading: 'Warum Frost Leitungen sprengt',
+        text: [
+          'Wasser dehnt sich beim Gefrieren um rund neun Prozent aus. Steht es in einer Leitung, entsteht ein enormer Druck, dem auch Metallrohre nicht standhalten. Oft merken Sie den Schaden erst beim Auftauen, wenn das Wasser aus dem Riss läuft.',
+          'Auch in der milden Rheinebene gibt es jeden Winter Frostnächte. Kritisch wird es dort, wo Leitungen kalt liegen und das Wasser lange steht.',
+        ],
+      },
+      {
+        heading: 'Diese Stellen sind gefährdet',
+        list: [
+          'Der Außenwasserhahn an Hauswand, Terrasse oder Garten',
+          'Leitungen in unbeheizten Kellerräumen, Garagen, Gartenhäusern und auf dem Dachboden',
+          'Leitungen, die in oder an Außenwänden verlaufen',
+          'Räume, die im Winter selten genutzt werden, etwa ein Gästezimmer oder eine Einliegerwohnung',
+          'Leitungen in der Nähe von Kellerfenstern oder Lüftungsöffnungen, die im Frost offen stehen',
+        ],
+      },
+      {
+        heading: 'Den Außenwasserhahn winterfest machen',
+        text: ['Der Außenwasserhahn ist die häufigste Frostfalle. So machen Sie ihn vor dem ersten Frost sicher:'],
+        list: [
+          'Schließen Sie das Absperrventil der Außenleitung im Haus. Es sitzt meist im Keller, kurz bevor die Leitung durch die Wand geht.',
+          'Öffnen Sie den Hahn draußen, damit das restliche Wasser ablaufen kann. Hat das Ventil innen eine kleine Entleerungsschraube, öffnen Sie auch diese kurz.',
+          'Lassen Sie den Außenhahn den Winter über offen. So kann sich kein Druck aufbauen, falls doch ein Rest Wasser gefriert.',
+          'Nehmen Sie Gartenschlauch und Kupplungsstücke ab, damit im Anschluss kein Wasser steht.',
+        ],
+        more: ['Es gibt auch frostsichere Außenarmaturen, bei denen das Ventil innerhalb der warmen Wand sitzt. Wer seinen Außenhahn ohnehin erneuern möchte, kann darüber nachdenken.'],
+      },
+      {
+        heading: 'Im Haus: Wärme ist der beste Frostschutz',
+        list: [
+          'Lassen Sie die Heizung im Winter eingeschaltet. Moderne Regelungen haben eine Frostschutzfunktion, die aber nur arbeitet, wenn die Anlage Strom hat und nicht ganz ausgeschaltet ist.',
+          'Drehen Sie Heizkörper in selten genutzten Räumen nicht auf null, sondern auf das Sternsymbol. Das ist die Frostschutzstellung und hält den Raum bei etwa sechs Grad.',
+          'Halten Sie Kellerfenster und Türen zu unbeheizten Räumen bei Frost geschlossen.',
+          'Dämmen Sie freiliegende Leitungen in kalten Räumen mit Rohrisolierung aus dem Baumarkt. Das verzögert das Auskühlen deutlich, ersetzt bei strengem Frost aber keine Wärme.',
+        ],
+        image: { src: '/assets/img/notfall-heizung.jpg', alt: 'Hand stellt ein Raumthermostat neben einem Heizkörper ein', caption: 'Nicht ganz abschalten: Die Frostschutzstellung hält auch ungenutzte Räume über null Grad.' },
+      },
+      {
+        heading: 'Wenn Sie länger verreisen oder ein Haus leer steht',
+        text: [
+          'Wer über die Feiertage verreist, sollte die Heizung auf eine niedrige Temperatur stellen, aber nicht abschalten. Steht ein Haus oder eine Wohnung länger leer, gibt es zwei sichere Wege: das Gebäude ausreichend beheizen oder das Wasser am Hauptabsperrhahn abstellen und die Leitungen entleeren.',
+          'Viele Wohngebäudeversicherungen verlangen in ihren Bedingungen genau das. Wer ein leerstehendes Gebäude im Winter weder beheizt noch entleert, riskiert im Schadensfall Ärger mit der Versicherung. Ein Blick in die eigenen Vertragsbedingungen lohnt sich.',
+        ],
+      },
+      {
+        heading: 'Wissen, wo der Hauptabsperrhahn ist',
+        text: [
+          'Platzt eine Leitung, zählt jede Minute. Suchen Sie den Hauptabsperrhahn deshalb jetzt, nicht erst im Notfall. Er sitzt meist im Keller oder Hausanschlussraum direkt neben der Wasseruhr.',
+          'Drehen Sie ihn einmal zu und wieder auf. Ein Ventil, das jahrelang nicht bewegt wurde, sitzt manchmal fest. Dann ist es besser, Sie merken das jetzt und lassen es tauschen, als wenn das Wasser schon läuft.',
+        ],
+      },
+      {
+        heading: 'Leitung eingefroren: was Sie tun können',
+        text: ['Kommt aus einem Hahn kein Wasser mehr oder nur ein dünner Strahl, obwohl der Rest des Hauses normal läuft, ist die Leitung vermutlich eingefroren. Dann gilt:'],
+        list: [
+          'Öffnen Sie den betroffenen Hahn, damit das Tauwasser abfließen kann.',
+          'Erwärmen Sie die Leitung langsam, zum Beispiel mit einem Föhn oder warmen, feuchten Tüchern. Beginnen Sie auf der Seite des Wasserhahns und arbeiten Sie sich zur gefrorenen Stelle vor.',
+          'Verwenden Sie niemals offenes Feuer wie eine Lötlampe oder einen Gasbrenner. Das ist brandgefährlich und kann das Rohr beschädigen.',
+          'Liegt die Leitung in der Wand oder kommen Sie nicht heran, versuchen Sie nichts mit Gewalt.',
+        ],
+        more: ['Achten Sie beim Auftauen auf Tropfen oder nasse Stellen. Ein Riss zeigt sich oft erst, wenn das Eis schmilzt.'],
+      },
+      {
+        heading: 'Rohrbruch: die ersten Schritte',
+        list: [
+          'Drehen Sie sofort den Hauptabsperrhahn zu.',
+          'Kommt Wasser in die Nähe von Steckdosen, Leitungen oder Geräten, schalten Sie die Sicherung für diesen Bereich aus.',
+          'Fangen Sie das Wasser auf, so gut es geht, und räumen Sie Möbel und Wertsachen aus dem nassen Bereich.',
+          'Machen Sie Fotos vom Schaden, bevor aufgeräumt wird. Die braucht Ihre Versicherung.',
+          'Rufen Sie einen Fachbetrieb, damit die Leitung dicht gemacht und geprüft wird.',
+        ],
+        more: ['Fällt bei Frost auch die Heizung aus, finden Sie in unserem Beitrag [Heizung fällt aus](/ratgeber/heizung-faellt-aus-was-tun) die wichtigsten Punkte zum Selbstprüfen. Wie Sie die Heizung vor dem Winter durchchecken, zeigt unser [Heizungscheck](/ratgeber/heizung-winterfit-machen).'],
+        cta: {
+          icon: 'droplets',
+          title: 'Rohrbruch oder eingefrorene Leitung?',
+          text: 'Bei einem Rohrbruch erreichen Sie unseren Notdienst rund um die Uhr. Für alles, was nicht sofort sein muss, schreiben Sie uns kurz, wo die Leitung liegt, gern mit Foto, dann melden wir uns.',
+          inquiry: 'Anfrage stellen',
+          more: { label: 'Zum Notdienst', href: '/notdienst' },
+        },
+      },
+    ],
+    faq: [
+      { q: 'Ab welcher Temperatur frieren Wasserleitungen ein?', a: 'Wasser gefriert bei null Grad. Gefährlich wird es, wenn ein Raum oder eine Außenwand über längere Zeit unter den Gefrierpunkt auskühlt, etwa in einem unbeheizten Keller, einer Garage oder am Außenwasserhahn. Eine kurze frostige Nacht reicht dort oft schon.' },
+      { q: 'Muss ich den Außenwasserhahn im Winter abstellen?', a: 'Ja, wenn es keine frostsichere Armatur ist. Schließen Sie das Absperrventil der Außenleitung im Haus, öffnen Sie den Hahn draußen, lassen Sie die Leitung leer laufen und den Hahn den Winter über offen.' },
+      { q: 'Darf ich die Heizung im Urlaub ausschalten?', a: 'Im Winter besser nicht. Stellen Sie die Heizung auf eine niedrige Temperatur oder die Thermostate auf die Frostschutzstellung mit dem Sternsymbol. So bleiben die Räume über null Grad und die Leitungen sind geschützt.' },
+      { q: 'Wie taue ich eine eingefrorene Leitung auf?', a: 'Hahn öffnen und die Leitung langsam mit einem Föhn oder warmen Tüchern erwärmen, von der Hahnseite her. Niemals offenes Feuer verwenden. Liegt die Leitung in der Wand oder sind Sie unsicher, rufen Sie einen Fachbetrieb.' },
+      { q: 'Was mache ich bei einem Rohrbruch zuerst?', a: 'Sofort den Hauptabsperrhahn zudrehen, bei Wasser in der Nähe von Elektrik die Sicherung für diesen Bereich ausschalten und den Schaden fotografieren. Danach einen Fachbetrieb rufen, der die Leitung abdichtet und prüft.' },
+    ],
+  },
   'heizungswartung': {
     title: 'Heizungswartung: Warum sich der jährliche Termin lohnt',
     description: 'Jährliche Heizungswartung: was dabei gemacht wird, warum sie Ausfällen vorbeugt, was der Schornsteinfeger prüft und welche Pflichten es gibt.',

@@ -50,6 +50,7 @@ const IMG = '/assets/img';
 /** Newest first. `service` is the group the article belongs to, `href` where its "more about this" link goes,
     `reason` the inquiry category the form under the article starts with. */
 export const POSTS = [
+  { slug: 'wasserleitungen-frost-schuetzen', image: `${IMG}/notfall-wasser.jpg`, service: 'notdienst', href: '/notdienst', reason: 'service', date: '2026-12-03' },
   { slug: 'heizungswartung', image: `${IMG}/blog-wartung.jpg`, service: 'heizung', href: '/heizung#gasheizung', reason: 'service', date: '2026-11-24' },
   { slug: 'hydraulischer-abgleich', image: `${IMG}/blog-abgleich.jpg`, service: 'heizung', href: '/heizung#heizungsmodernisierung', reason: 'service', date: '2026-11-17' },
   { slug: 'richtig-lueften-und-heizen', image: `${IMG}/blog-lueften.jpg`, service: 'heizung', href: '/heizung', reason: 'service', date: '2026-11-10' },

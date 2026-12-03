@@ -2,6 +2,21 @@
 import type { PostSlug, PostText } from '.';
 
 export const en: Record<PostSlug, PostText> = {
+  'wasserleitungen-frost-schuetzen': {
+    title: 'Protecting water pipes from frost: how to avoid a burst pipe',
+    description: 'Frost and water pipes: which spots are at risk, how to winterise the outside tap and pipes, and what to do if a pipe freezes.',
+    excerpt: 'One frosty night is enough for a pipe in a cold cellar or at the outside tap to burst. A few steps before winter prevent it.',
+    alt: 'Leaking water pipe under a kitchen sink',
+    takeaways: [
+      'Pipes in unheated rooms, in outside walls and the outside tap are most at risk.',
+      'Shut off the outside tap from inside before the first frost and drain the line.',
+      'Never switch the heating off completely in winter, and know where the main stopcock is.',
+    ],
+    sections: [
+      { heading: 'Outside tap and unheated rooms', text: ['Shut off and drain the outside tap; keep rooms above freezing with the frost setting; insulate exposed pipes.'] },
+      { heading: 'Frozen or burst pipe', text: ['Thaw slowly without open flame; on a burst pipe close the main stopcock, cut power near water, take photos, call a plumber.'] },
+    ],
+  },
   'heizungswartung': {
     title: 'Heating maintenance: why the annual service pays off',
     description: 'Annual heating maintenance: what is done, why it prevents breakdowns, what the chimney sweep checks and which duties apply.',
