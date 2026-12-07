@@ -4,8 +4,8 @@ import type { Copy } from '.';
 
 export const en: Copy = {
   meta: {
-    title: 'Plumbing, Heating & Air Conditioning in Mannheim | Treu Haustechnik',
-    description: 'Master business for plumbing, heating and air conditioning in Mannheim: heating replacement, heat pumps, bathroom renovation, air conditioning and a 24/7 emergency service. Send your inquiry now.',
+    title: 'Heating & Plumbing Mannheim: Master Business | Treu Haustechnik',
+    description: 'Master plumber and heating engineer from Mannheim-Gartenstadt: heating replacement, heat pumps, bathroom renovation, plumbing and air conditioning. {rating} out of 5 on Google, 24/7 emergency service.',
   },
   a11y: {
     skip: 'Skip to content',
@@ -27,8 +27,8 @@ export const en: Copy = {
 
   home: {
     hero: {
-      title: ['Plumbing, Heating and Air Conditioning in Mannheim', 'from the Master Business'],
-      lead: 'Heat pumps, heating replacement, bathrooms and air conditioning from one source. Emergency service 24/7.',
+      title: ['Your master installer in Mannheim for', 'heating, plumbing & bathrooms'],
+      lead: 'Heating replacement, heat pumps, bathroom renovation and air conditioning from one source, right here in Mannheim-Gartenstadt. Emergency service around the clock.',
       services: {
         heizung: 'Modernisation, heat pump, gas & oil',
         'sanitaer-bad': 'Bathroom renovation, accessible, water',
@@ -57,6 +57,18 @@ export const en: Copy = {
       checklistTitle: ['Handover', 'checklist'],
       checklist: ['Installation complete', 'System checked', 'Commissioned', 'Operation explained'],
     },
+    overview: {
+      eyebrow: 'Services at a glance',
+      title: ['Heating, plumbing, air conditioning and emergencies', 'in Mannheim'],
+      aside: 'Treu Haustechnik is a master business from {district}. The owner, {owner}, is a master plumber and heating engineer, master since {year}. Customers rate us {rating} out of 5 stars on Google ({count} reviews).',
+      guides: 'From the guide',
+      groups: {
+        heizung: { title: 'Heating & heat pumps', text: 'Heating replacement in old and new buildings, heat pumps, gas and oil heating: we advise, install, maintain and set the system up properly.' },
+        'sanitaer-bad': { title: 'Plumbing & bathrooms', text: 'Bathrooms from the guest WC to the complete bathroom, accessible too, plus drinking water and wastewater pipes and water treatment against limescale.' },
+        klima: { title: 'Air conditioning', text: 'Split air conditioners for flats, houses and businesses: advice, installation, maintenance and cleaning.' },
+        notdienst: { title: 'Emergency service 24/7', text: 'Heating failure, burst pipe, water damage or blocked drain: you can reach us around the clock on {phone}.' },
+      },
+    },
     local: {
       eyebrow: 'Local',
       title: ['Building services for', 'Mannheim and the region'],
@@ -70,6 +82,9 @@ export const en: Copy = {
       ],
     },
     faq: [
+      { q: 'Do you replace heating systems in Mannheim, in old buildings too?', a: 'Yes. We replace gas and oil heating, install heat pumps and modernise existing systems, in old buildings too. Which system suits your house we clarify in advance during the consultation. Photos of the existing system help us assess it.' },
+      { q: 'Do you renovate bathrooms too?', a: 'Yes, from the guest WC to the complete bathroom, accessible with a level-access shower if you like. We renew sanitary fittings and pipes and agree every step with you beforehand.' },
+      { q: 'Who is behind Treu Haustechnik?', a: 'The business is run by {owner}, {ownerTitle}. Treu Haustechnik has been a master business since {year} and is based in {district}.' },
       { q: 'How do I send an inquiry?', a: 'Through the form on this page: you choose what it is about, describe it briefly, upload photos if you like and leave your contact details. We get back to you by email or phone.' },
       { q: 'Which area do you cover?', a: 'Our business is based in {district}. We work in Mannheim and the surrounding area. If you are unsure whether we come to you, just ask.' },
       { q: 'Why should I upload photos?', a: 'With photos of your bathroom, your heating system or the damage we can judge the situation better and prepare a more accurate quote. Photos are optional.' },
@@ -141,6 +156,8 @@ export const en: Copy = {
     bandEyebrowUrgent: 'First aid',
     moreEyebrow: 'More services',
     moreTitle: ['We also take care', 'of this for you'],
+    guideEyebrow: 'Guide',
+    guideTitle: 'Guide on',
   },
 
   services: {

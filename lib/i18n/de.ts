@@ -3,8 +3,9 @@
 export const de = {
   meta: {
     // Search terms first, the brand last: this is what Google shows as the result's headline
-    title: 'Sanitär, Heizung & Klima in Mannheim | Treu Haustechnik',
-    description: 'Meisterbetrieb für Sanitär, Heizung und Klima in Mannheim: Heizungstausch, Wärmepumpe, Badsanierung, Klimaanlagen und 24/7-Notdienst. Jetzt anfragen.',
+    // The homepage's searches (Search Console): "heizung mannheim", "heizungsfirma mannheim", "installateur mannheim", "heizung sanitär mannheim"
+    title: 'Heizung & Sanitär Mannheim: Meisterbetrieb | Treu Haustechnik',
+    description: 'Installateur- und Heizungsbaumeister aus Mannheim-Gartenstadt: Heizungstausch, Wärmepumpe, Badsanierung, Sanitär und Klima. {rating} von 5 bei Google, Notdienst 24/7.',
   },
   a11y: {
     skip: 'Zum Inhalt springen',
@@ -28,8 +29,8 @@ export const de = {
   home: {
     hero: {
       // The page's one h1: the trade and the town people search for, then the trust word
-      title: ['Ihr Meisterbetrieb aus Mannheim für', 'Sanitär, Heizung & Klimatechnik'],
-      lead: 'Wärmepumpen, Heizungstausch, Badsanierung und Klimaanlagen aus einer Hand. Notdienst rund um die Uhr.',
+      title: ['Ihr Installateur-Meisterbetrieb in Mannheim für', 'Heizung, Sanitär & Bad'],
+      lead: 'Heizungstausch, Wärmepumpe, Badsanierung und Klimaanlagen aus einer Hand, direkt aus Mannheim-Gartenstadt. Notdienst rund um die Uhr.',
       // One line under each service in the cards below the headline
       services: {
         heizung: 'Modernisierung, Wärmepumpe, Gas & Öl',
@@ -59,6 +60,19 @@ export const de = {
       checklistTitle: ['Abnahme-', 'Checkliste'],
       checklist: ['Montage abgeschlossen', 'Anlage geprüft', 'In Betrieb genommen', 'Bedienung erklärt'],
     },
+    // Every service page with its sub-services and two Ratgeber articles, as plain links (app/page.tsx)
+    overview: {
+      eyebrow: 'Leistungen im Überblick',
+      title: ['Heizung, Sanitär, Klima und Notdienst', 'in Mannheim'],
+      aside: 'Treu Haustechnik ist ein Meisterbetrieb aus {district}. Inhaber {owner} ist {ownerTitle}, Meister seit {year}. Auf Google bewerten uns Kunden mit {rating} von 5 Sternen ({count} Rezensionen).',
+      guides: 'Aus dem Ratgeber',
+      groups: {
+        heizung: { title: 'Heizungsbau & Wärmepumpe', text: 'Heizungstausch im Altbau und im Neubau, Wärmepumpen, Gas- und Ölheizungen: Wir beraten, bauen ein, warten und stellen die Anlage richtig ein.' },
+        'sanitaer-bad': { title: 'Sanitär & Badsanierung', text: 'Bäder vom Gäste-WC bis zum Komplettbad, auch barrierefrei, dazu Trinkwasser- und Abwasserleitungen und Wasseraufbereitung gegen Kalk.' },
+        klima: { title: 'Klimaanlagen', text: 'Split-Klimaanlagen für Wohnung, Haus und Gewerbe: Beratung, Installation, Wartung und Reinigung.' },
+        notdienst: { title: 'Notdienst 24/7', text: 'Heizungsausfall, Rohrbruch, Wasserschaden oder verstopfter Abfluss: Wir sind rund um die Uhr unter {phone} erreichbar.' },
+      },
+    },
     local: {
       eyebrow: 'Vor Ort',
       title: ['Haustechnik für', 'Mannheim und die Region'],
@@ -72,6 +86,9 @@ export const de = {
       ],
     },
     faq: [
+      { q: 'Tauschen Sie Heizungen in Mannheim auch im Altbau?', a: 'Ja. Wir tauschen Gas- und Ölheizungen, bauen Wärmepumpen ein und modernisieren bestehende Anlagen, auch im Altbau. Welches System zu Ihrem Haus passt, klären wir vorab in der Beratung. Fotos der bestehenden Anlage helfen uns bei der Einschätzung.' },
+      { q: 'Sanieren Sie auch Bäder?', a: 'Ja, vom Gäste-WC bis zum Komplettbad, auf Wunsch barrierefrei mit bodengleicher Dusche. Wir erneuern Sanitärobjekte und Leitungen und stimmen jeden Schritt vorher mit Ihnen ab.' },
+      { q: 'Wer steht hinter Treu Haustechnik?', a: 'Den Betrieb führt {owner}, {ownerTitle}. Treu Haustechnik ist seit {year} ein Meisterbetrieb und hat seinen Sitz in {district}.' },
       { q: 'Wie stelle ich eine Anfrage?', a: 'Über das Formular auf dieser Seite: Sie wählen Ihr Anliegen, beschreiben es kurz, laden auf Wunsch Fotos hoch und hinterlassen Ihre Kontaktdaten. Wir melden uns per E-Mail oder Telefon bei Ihnen.' },
       { q: 'In welchem Gebiet sind Sie tätig?', a: 'Unser Betrieb sitzt in {district}. Wir arbeiten in Mannheim und Umgebung. Wenn Sie unsicher sind, ob wir zu Ihnen kommen, fragen Sie einfach an.' },
       { q: 'Warum soll ich Fotos hochladen?', a: 'Mit Fotos Ihres Bads, Ihrer Heizung oder des Schadens können wir die Situation besser einschätzen und ein genaueres Angebot erstellen. Die Fotos sind freiwillig.' },
@@ -144,6 +161,9 @@ export const de = {
     bandEyebrowUrgent: 'Erste Hilfe',
     moreEyebrow: 'Weitere Leistungen',
     moreTitle: ['Auch das übernehmen', 'wir für Sie'],
+    // The Ratgeber articles that belong to the page's service: "Ratgeber zum Thema Heizung"
+    guideEyebrow: 'Ratgeber',
+    guideTitle: 'Ratgeber zum Thema',
   },
 
   services: {

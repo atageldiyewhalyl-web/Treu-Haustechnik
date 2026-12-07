@@ -10,7 +10,7 @@ import { Motion } from '@/components/motion';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
 import { SmoothScroll } from '@/components/smooth-scroll';
-import { getCopy, getLang } from '@/lib/i18n/server';
+import { facts, getCopy, getLang } from '@/lib/i18n/server';
 import { SITE } from '@/lib/site';
 import './globals.css';
 
@@ -24,7 +24,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(SITE.url),
     title: { default: meta.title, template: `%s | ${SITE.name}` },
-    description: meta.description,
+    description: facts(meta.description),
     openGraph: { type: 'website', locale: 'de_DE', siteName: SITE.name, images: ['/assets/img/hero-installer-wide.jpg'] },
   };
 }

@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import { Cta, Link, TextLink } from '@/components/cta';
+import { PostCard } from '@/components/blog';
 import { GoogleG, Icon, type IconName } from '@/components/icons';
 import { Accent, Emergency, FaqSection, Hero, Inquiry, MainActions, Reviews, SectionHead } from '@/components/sections';
-import { facts, getCopy } from '@/lib/i18n/server';
+import { postsFor } from '@/lib/blog';
+import { facts, getCopy, getLang } from '@/lib/i18n/server';
 import { SERVICES, getService, itemCopy } from '@/lib/services';
 import { INQUIRY_ANCHOR, SITE } from '@/lib/site';
 import { cx, idx } from '@/lib/ui';
@@ -61,6 +63,8 @@ export default async function ServicePage(props: PageProps<'/[service]'>) {
   const name = client.names[service.slug];
   const urgent = service.slug === 'notdienst';
   const others = SERVICES.filter(({ slug }) => slug !== service.slug);
+  // Every Ratgeber article that belongs to this service, newest first
+  const guides = postsFor(await getLang()).filter((post) => post.service === service.slug);
   const count = service.items.length;
 
   // On the emergency page the phone comes first; everywhere else the inquiry form does
@@ -153,6 +157,19 @@ export default async function ServicePage(props: PageProps<'/[service]'>) {
           </ul>
         </div>
       </section>
+
+      {guides.length > 0 && (
+        <section className="section" id="ratgeber">
+          <div className="wrap">
+            <SectionHead eyebrow={page.guideEyebrow} title={[page.guideTitle, name]}>
+              <TextLink href="/ratgeber">{copy.blog.all}</TextLink>
+            </SectionHead>
+            <ul className="posts posts--index">
+              {guides.map((post, i) => <PostCard key={post.slug} post={post} index={i} />)}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <Inquiry preselect={service.reason} />
     </main>

@@ -783,6 +783,23 @@ html.js .trust li[data-reveal].is-in svg { transform: none; }
 .why-grid__no { font: 600 .78rem/1 var(--font-display); color: var(--orange-ink); }
 @media (max-width: 800px) { .why-grid { grid-template-columns: 1fr; } }
 
+/* Homepage: every service page with its sub-services and two Ratgeber articles, as plain links (app/page.tsx) */
+.section--overview { padding-top: calc(var(--section) * .4); }   /* follows the white services carousel directly */
+.overview { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px var(--gap); }
+.overview > li { display: grid; align-content: start; justify-items: start; gap: 10px; padding-top: 20px; border-top: 1.5px solid var(--ink); }
+.overview .glyph { font-size: 2.2rem; }
+.overview h3 { font: 500 1.2rem/1.2 var(--font-display); letter-spacing: -.02em; }
+.overview h3 a { transition: color .2s; }
+.overview h3 a:hover { color: var(--orange-ink); }
+.overview > li > p:not(.overview__label) { font-size: .9rem; line-height: 1.55; color: var(--ink-2); }
+.overview__label { margin-top: 6px; font: 600 .68rem/1 var(--font-body); letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3); }
+.overview__links { display: grid; gap: 7px; font: 500 .9rem/1.35 var(--font-body); }
+.overview__links a { text-decoration: underline; text-decoration-color: rgb(var(--orange-rgb) / .45); text-underline-offset: 3px; transition: color .2s, text-decoration-color .2s; }
+.overview__links a:hover { color: var(--orange-ink); text-decoration-color: currentColor; }
+.overview__links--guides { font-weight: 400; color: var(--ink-2); }
+@media (max-width: 1040px) { .overview { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .overview { grid-template-columns: 1fr; } }
+
 
 /* ---------- Plain pages: contact, legal, 404 ---------- */
 .page-head { display: grid; justify-items: start; gap: 18px; padding-block: 28px 44px; }
