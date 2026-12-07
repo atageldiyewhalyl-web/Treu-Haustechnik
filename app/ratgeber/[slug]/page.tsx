@@ -26,12 +26,13 @@ async function load(props: PageProps<'/ratgeber/[slug]'>) {
 }
 
 export async function generateMetadata(props: PageProps<'/ratgeber/[slug]'>): Promise<Metadata> {
-  const { slug, title, description, image, date } = await load(props);
+  const { slug, title, metaTitle, description, image, date } = await load(props);
   return {
-    title,
+    // A search title of its own stands without the brand, so it fits the result line
+    title: metaTitle ? { absolute: metaTitle } : title,
     description,
     alternates: { canonical: `/ratgeber/${slug}` },
-    openGraph: { type: 'article', title, description, images: [image], publishedTime: date, authors: [SITE.name] },
+    openGraph: { type: 'article', title: metaTitle ?? title, description, images: [image], publishedTime: date, authors: [SITE.name] },
   };
 }
 
@@ -39,7 +40,12 @@ export default async function PostPage(props: PageProps<'/ratgeber/[slug]'>) {
   const post = await load(props);
   const lang = await getLang();
   const { blog, cta, client } = await getCopy();
-  const others = postsFor(lang).filter(({ slug }) => slug !== post.slug).slice(0, 3);
+  // Articles on the same service first, then the others, each list starting after this article and wrapping
+  // round: so every article, the oldest included, is linked from the articles next to it
+  const all = postsFor(lang);
+  const at = all.findIndex(({ slug }) => slug === post.slug);
+  const rest = [...all.slice(at + 1), ...all.slice(0, at)];
+  const others = [...rest.filter(({ service }) => service === post.service), ...rest.filter(({ service }) => service !== post.service)].slice(0, 3);
   const url = `${SITE.url}/ratgeber/${post.slug}`;
   const business = { '@type': 'Organization', name: SITE.name, url: SITE.url };
 
@@ -66,7 +72,7 @@ export default async function PostPage(props: PageProps<'/ratgeber/[slug]'>) {
       <article className="article">
         <header className="article__head wrap">
           <nav className="crumbs" aria-label={blog.crumbs}>
-            <Link href="/">{blog.home}</Link><span aria-hidden="true">/</span><Link href="/ratgeber">{blog.eyebrow}</Link><span aria-hidden="true">/</span><span>{client.names[post.service]}</span>
+            <Link href="/">{blog.home}</Link><span aria-hidden="true">/</span><Link href="/ratgeber">{blog.eyebrow}</Link><span aria-hidden="true">/</span><Link href={`/${post.service}`}>{client.names[post.service]}</Link>
           </nav>
           <h1 className="h1 h1--dark">{post.title}</h1>
           <p className="article__lead">{post.excerpt}</p>

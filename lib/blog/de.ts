@@ -188,7 +188,9 @@ export const de: Record<PostSlug, PostText> = {
 
   'hydraulischer-abgleich': {
     title: 'Hydraulischer Abgleich: Wann er sich lohnt und wann er Pflicht ist',
-    description: 'Hydraulischer Abgleich erklärt: woran Sie merken, dass er fehlt, wie er abläuft und wann er nach dem Gebäudemodernisierungsgesetz vorgeschrieben ist.',
+    // Search Console (Nov 2026): "hydraulischer abgleich sinnvoll", "… wie oft", "… pflicht"
+    metaTitle: 'Hydraulischer Abgleich: Wann sinnvoll, wann Pflicht, wie oft?',
+    description: 'Räume ungleich warm, Heizkörper rauschen? Wann ein hydraulischer Abgleich sinnvoll ist, wann er Pflicht ist, wie er abläuft und ob er wiederholt werden muss.',
     excerpt: 'Ein Heizkörper wird glühend heiß, der im Nachbarzimmer bleibt lauwarm, und in den Leitungen rauscht es. Oft fehlt dann der hydraulische Abgleich. Wir erklären, was dahintersteckt und wann er vorgeschrieben ist.',
     alt: 'Heizkörper unter einem Sprossenfenster in einem Altbau',
     takeaways: [
@@ -263,13 +265,15 @@ export const de: Record<PostSlug, PostText> = {
       { q: 'Reicht es, die Thermostate richtig einzustellen?', a: 'Nein. Der Thermostatkopf regelt nur die Raumtemperatur. Wie viel Wasser durch den Heizkörper fließen kann, legt die Voreinstellung im Ventil darunter fest. Genau diese Werte werden beim Abgleich berechnet und eingestellt.' },
       { q: 'Was ist der Unterschied zwischen Verfahren A und B?', a: 'Bei Verfahren A wird die Heizlast der Räume vereinfacht abgeschätzt. Bei Verfahren B wird sie für jeden Raum berechnet. Verfahren B ist genauer und wird verlangt, wo der Abgleich gesetzlich vorgeschrieben ist.' },
       { q: 'Wovon hängt der Aufwand ab?', a: 'Vor allem von der Zahl der Heizkörper und davon, ob alte Ventile getauscht werden müssen. Nach einem Blick auf Ihre Anlage können wir Ihnen sagen, was zu tun ist, und Ihnen ein Angebot machen.' },
-      { q: 'Muss der Abgleich später wiederholt werden?', a: 'Wenn sich am Haus etwas ändert, etwa durch neue Fenster, eine Dämmung oder neue Heizkörper, sollte er angepasst werden. Sonst bleiben die eingestellten Werte gültig.' },
+      { q: 'Wie oft muss ein hydraulischer Abgleich gemacht werden?', a: 'In der Regel einmal. Wenn sich am Haus etwas ändert, etwa durch neue Fenster, eine Dämmung oder neue Heizkörper, sollte er angepasst werden. Sonst bleiben die eingestellten Werte gültig.' },
     ],
   },
 
   'richtig-lueften-und-heizen': {
     title: 'Richtig lüften und heizen im Winter: So vermeiden Sie Schimmel',
-    description: 'Richtig lüften und heizen im Winter: wie oft lüften, welche Raumtemperatur, welche Luftfeuchte? Tipps gegen Schimmel vom Heizungsbauer aus Mannheim.',
+    // Search Console (Nov 2026): "richtig lüften und heizen im winter" at position 11
+    metaTitle: 'Richtig lüften und heizen im Winter: wie oft, wie warm?',
+    description: 'Stoßlüften statt Kippfenster: zwei- bis dreimal täglich fünf Minuten, 20 °C im Wohnzimmer, 17 °C im Schlafzimmer, 40 bis 60 % Luftfeuchte. So beugen Sie Schimmel vor.',
     excerpt: 'Im Winter treffen warme, feuchte Raumluft und kalte Wände aufeinander. Mit ein paar Gewohnheiten beim Lüften und Heizen beugen Sie Schimmel vor und verschwenden keine Energie.',
     alt: 'Beschlagene Fensterscheibe mit Kondenswasser',
     takeaways: [

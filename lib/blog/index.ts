@@ -10,6 +10,8 @@ import { en } from './en';
 export interface PostText {
   /** The page's h1 and its title in search results */
   title: string;
+  /** Optional: a shorter title for search results only (shown without the brand); the h1 stays `title` */
+  metaTitle?: string;
   /** Meta description: what the search result says under the title */
   description: string;
   /** The teaser on the cards */
